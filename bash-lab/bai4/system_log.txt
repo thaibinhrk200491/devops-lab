@@ -1,0 +1,4 @@
+Checking system on Binh-PC
+Disk Usage: 42%
+[2026-12-29 18:56:41] [Warning: Disk usage exceeds 40%!
+CPU Usage: 8%
